@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Amr Mohsen</h1>
-<h3 align="center">Frontend Engineer @ STC · ex-Vodafone · ITI Graduate · Angular Enthusiast</h3>
+<h3 align="center">Senior Frontend Engineer @ stc · ex-Vodafone · Angular · TypeScript · RxJS</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amr-mohsen-78b807144"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/amr-mohsen-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://codepen.io/Amr_Saker"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/></a>
   <img src="https://komarev.com/ghpvc/?username=Amr-mohsen64&style=for-the-badge&color=DD0031&label=Profile+Views" alt="Profile views"/>
 </p>
@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-- 💼 Frontend Engineer at **STC**, previously at **Vodafone**
+- 💼 Senior Frontend Engineer at **STC**, previously at **Vodafone**
 - 🎓 Graduate of the **Information Technology Institute (ITI)**
 - 🅰️ Deep focus on **Angular**: Signals, RxJS, declarative patterns, state management, standalone components & Angular Elements
 - 🧩 Also build full-stack apps with **NestJS / Node.js**, **MongoDB** and **MySQL**
